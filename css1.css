@@ -1,0 +1,11 @@
+body {
+ background-image: url('img/reception.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+img {
+  border: 1px solid #ccc;
+  margin: 10px;
+  padding: 5px;
+}
